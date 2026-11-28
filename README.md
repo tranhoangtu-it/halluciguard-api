@@ -7,6 +7,12 @@
 
 **HalluciGuard API** — AI Hallucination Firewall as a Service. Detects and filters fabricated APIs, non-existent imports, invalid built-in calls, wrong kwargs, and factual hallucinations in LLM outputs in real time.
 
+<p align="center">
+  <img src="assets/quickstart-demo.svg" alt="HalluciGuard API Quickstart Demo" width="840" />
+</p>
+
+**One-line Quickstart:** `git clone https://github.com/tranhoangtu-it/halluciguard-api.git && cd halluciguard-api && pip install -r requirements.txt && uvicorn halluciguard_api.main:app --host 0.0.0.0 --port 8000`
+
 ## Architecture
 
 ```

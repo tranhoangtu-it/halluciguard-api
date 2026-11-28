@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360" role="img" aria-label="HalluciGuard API Quickstart Demo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#111b2e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="840" height="360" rx="14" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0" y="0" width="840" height="42" rx="14" fill="#0f172a"/>
+  <rect x="0" y="28" width="840" height="14" fill="#0f172a"/>
+  <circle cx="24" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="44" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="21" r="6" fill="#10b981"/>
+  <text x="420" y="26" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" text-anchor="middle">halluciguard-api · FastAPI Hallucination Firewall</text>
+  <rect x="24" y="58" width="792" height="36" rx="8" fill="#09101d" stroke="#1e293b"/>
+  <text x="40" y="81" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">$ pip install -r requirements.txt &amp;&amp; uvicorn halluciguard_api.main:app --port 8000</text>
+  <rect x="24" y="108" width="386" height="226" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="42" y="134" fill="#38bdf8" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">1. Request · POST /api/v1/validate/code</text>
+  <text x="42" y="162" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">X-API-Key: hg_demo</text>
+  <text x="42" y="188" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">{</text>
+  <text x="58" y="210" fill="#a5f3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"language": "python",</text>
+  <text x="58" y="232" fill="#a5f3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"code": "from os import quantum_sort"</text>
+  <text x="42" y="254" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">}</text>
+  <rect x="42" y="276" width="350" height="42" rx="6" fill="#09101d" stroke="#1e293b"/>
+  <text x="54" y="294" fill="#64748b" font-family="system-ui, -apple-system, sans-serif" font-size="11">TypeScript SDK: sdk/halluciguard.ts</text>
+  <text x="54" y="310" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">await guard.validateCode(snippet, 'python')</text>
+  <rect x="430" y="108" width="386" height="226" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="448" y="134" fill="#2dd4bf" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700">2. Firewall Verdict · Blocked Hallucination</text>
+  <rect x="448" y="148" width="122" height="24" rx="12" fill="#7f1d1d" stroke="#ef4444"/>
+  <text x="509" y="164" fill="#fecaca" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">safe: false</text>
+  <rect x="580" y="148" width="150" height="24" rx="12" fill="#0f292a" stroke="#14b8a6"/>
+  <text x="655" y="164" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" text-anchor="middle">AST + Stdlib Check</text>
+  <text x="448" y="198" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"issues": [</text>
+  <text x="464" y="220" fill="#fca5a5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"type": "fake_import",</text>
+  <text x="464" y="242" fill="#fde68a" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"symbol": "os.quantum_sort",</text>
+  <text x="464" y="264" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">"reason": "Not in Python stdlib"</text>
+  <text x="448" y="286" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">]</text>
+  <rect x="448" y="302" width="350" height="20" rx="4" fill="url(#accent)" opacity="0.16"/>
+  <text x="458" y="316" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Swagger UI: /docs · Usage: GET /api/v1/usage · Health: /health</text>
+</svg>
